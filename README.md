@@ -2,7 +2,7 @@
 
 Este repositorio recopila algunos de los proyectos y prácticas que realizo durante mis estudios en la Universitat Oberta de Catalunya (UOC), especialmente en el ámbito de la ingeniería, la programación y la gestión de proyectos.
 
-## ¿Qué encontrarás aquí?
+# ¿Qué encontrarás aquí?
 
 - Prácticas de programación (C, estructuras de datos, TAD, recursividad, etc.).
 - Proyectos relacionados con gestión de proyectos, trabajo en equipo y planificación.
@@ -10,7 +10,7 @@ Este repositorio recopila algunos de los proyectos y prácticas que realizo dura
 
 Este repositorio está pensado como un portafolio vivo: se irá actualizando a medida que avance en el grado y complete nuevos proyectos.
 
-## Organización del repositorio
+# Organización del repositorio
 
 La idea es organizar el contenido por carpetas, por ejemplo:
 
@@ -20,7 +20,7 @@ La idea es organizar el contenido por carpetas, por ejemplo:
 
 Con el tiempo, esta estructura podrá adaptarse según los proyectos que vaya incorporando.
 
-## Sobre mí
+# Sobre mí
 
 Soy José Boix Casanova y estudio Grado en Ing. de Tecnologías y Servicios de Telecomunicacióningeniería en la UOC. Actualmente estoy ampliando mis conocimientos con nuevas materias tanto de programación como de gestión de procesos y estoy descubriendo la gestión y planificación de proyectos técnicos, que comienzo a aplicar en mi entorno laboral.
 
