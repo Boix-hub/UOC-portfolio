@@ -1,2 +1,34 @@
-# UOC-portfolio
-Portafolio de proyectos de programación y trabajos de la UOC (Grado de Ingeniería de Tecnologías y Servicios de Telecomunicación)
+# Portafolio UOC – José Boix Casanova
+
+Este repositorio recopila algunos de los proyectos y prácticas que realizo durante mis estudios en la Universitat Oberta de Catalunya (UOC), especialmente en el ámbito de la ingeniería, la programación y la gestión de proyectos.
+
+## ¿Qué encontrarás aquí?
+
+- Prácticas de programación (C, estructuras de datos, TAD, recursividad, etc.).
+- Proyectos relacionados con gestión de proyectos, trabajo en equipo y planificación.
+- Actividades y entregas de diferentes asignaturas que considere relevantes para mi trayectoria profesional.
+
+Este repositorio está pensado como un portafolio vivo: se irá actualizando a medida que avance en el grado y complete nuevos proyectos.
+
+## Organización del repositorio
+
+La idea es organizar el contenido por carpetas, por ejemplo:
+
+- "practicas-programacion/" – Ejercicios y prácticas de la asignatura de Prácticas de Programación.
+- "gestion-proyectos/" – Documentos y material de la asignatura de Gestión de Proyectos.
+- "otros-proyectos/" – Actividades, retos y trabajos de otras asignaturas.
+
+Con el tiempo, esta estructura podrá adaptarse según los proyectos que vaya incorporando.
+
+## Sobre mí
+
+Soy José Boix Casanova y estudio Grado en Ing. de Tecnologías y Servicios de Telecomunicacióningeniería en la UOC. Actualmente estoy ampliando mis conocimientos con nuevas materias tanto de programación como de gestión de procesos y estoy descubriendo la gestión y planificación de proyectos técnicos, que comienzo a aplicar en mi entorno laboral.
+
+Además de la parte académica, cuento con experiencia profesional en el sector industrial, especialmente en entornos técnicos y de mantenimiento. Esto me permite conectar lo que estudio con problemas reales, buscando soluciones prácticas y aplicables en el día a día.
+
+Me interesan especialmente:
+- La programación y el diseño de soluciones claras y bien estructuradas.
+- La gestión y planificación de proyectos técnicos.
+- La mejora y optimización de procesos en entornos industriales mediante la tecnología.
+- La implantación de nuevas técnicas para optimizar los procesos.
+- La aplicación de la inteligencia artificial dentro de mi entorno laboral.
