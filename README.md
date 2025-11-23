@@ -22,13 +22,18 @@ Con el tiempo, esta estructura podrá adaptarse según los proyectos que vaya in
 
 # Sobre mí
 
-Soy José Boix Casanova y estudio Grado en Ing. de Tecnologías y Servicios de Telecomunicacióningeniería en la UOC. Actualmente estoy ampliando mis conocimientos con nuevas materias tanto de programación como de gestión de procesos y estoy descubriendo la gestión y planificación de proyectos técnicos, que comienzo a aplicar en mi entorno laboral.
+Soy José Boix Casanova y estudio el Grado en Ingeniería de Tecnologías y Servicios de Telecomunicación en la UOC. Actualmente estoy ampliando mis conocimientos en nuevas materias relacionadas con la programación y la gestión de procesos. Tambien estoy profundizando en la gestión y planificación de proyectos técnicos, que he empezado a aplicar en mi entorno laboral.
 
-Además de la parte académica, cuento con experiencia profesional en el sector industrial, especialmente en entornos técnicos y de mantenimiento. Esto me permite conectar lo que estudio con problemas reales, buscando soluciones prácticas y aplicables en el día a día.
+Además de la parte académica, cuento con experiencia profesional en el sector industrial, especialmente en entornos técnicos y de mantenimiento. Esto me permite conectar lo que estudio con situaciones reales y buscar soluciones prácticas y aplicables en el día a día.
 
 Me interesan especialmente:
-- La programación y el diseño de soluciones claras y bien estructuradas.
-- La gestión y planificación de proyectos técnicos.
-- La mejora y optimización de procesos en entornos industriales mediante la tecnología.
-- La implantación de nuevas técnicas para optimizar los procesos.
-- La aplicación de la inteligencia artificial dentro de mi entorno laboral.
+
+La programación y el diseño de soluciones claras y bien estructuradas.
+
+La gestión y planificación de proyectos técnicos.
+
+La mejora y optimización de procesos en entornos industriales mediante la tecnología.
+
+La implantación de nuevas técnicas para optimizar los procesos.
+
+La aplicación de la inteligencia artificial en mi entorno laboral.
